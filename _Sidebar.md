@@ -20,22 +20,20 @@
 * [The Housing Stock][stockanalysis]
 * [Report of Typologies][typologyreport]
 * [Strategies][strategies]
-* [Implemented CHM][chm]
 
-[home]: https://github.com/EnHub-UK/Platform/wiki
-[usermanual]: https://github.com/EnHub-UK/Platform/wiki/Simulation-Test
-[simulation]: https://github.com/EnHub-UK/Platform/wiki/Simulation
-[systemreq]: https://github.com/EnHub-UK/Platform/wiki/System-Requirements
-[syntax]: https://github.com/EnHub-UK/Platform/wiki/Syntax-Style
-[subset]: https://github.com/EnHub-UK/Platform/wiki/Stock-Subsets
-[volumetric]: https://github.com/EnHub-UK/Platform/wiki/Creation-of-Volumetric-Archetypes
-[OAT]: https://github.com/EnHub-UK/Platform/wiki/OAT-Analysis
-[typologyreport]: https://github.com/EnHub-UK/Platform/wiki/Report-of-Typologies
-[stockanalysis]: https://github.com/EnHub-UK/Platform/wiki/Report-of-the-Housing-Stock
-[datacollection]: https://github.com/EnHub-UK/Platform/wiki/Data-Sources
-[heating]: https://github.com/EnHub-UK/Platform/wiki/Heating-Systems-Implementation
-[occupancy]: https://github.com/EnHub-UK/Platform/wiki/Occupancy-Module
-[profiler]: https://github.com/EnHub-UK/Platform/wiki/Schedules-and-Profiles
-[strategies]: https://github.com/EnHub-UK/Platform/
-[chm]: https://github.com/EnHub-UK/Platform/wiki/Implementation-of-the-CHM
-[licenses]: https://github.com/EnHub-UK/Platform/wiki/Licenses
+[home]: https://github.com/EnHub-UK/Summary/wiki
+[usermanual]: https://github.com/EnHub-UK/Summary/wiki/Simulation-Test
+[simulation]: https://github.com/EnHub-UK/Summary/wiki/Simulation
+[systemreq]: https://github.com/EnHub-UK/Summary/wiki/System-Requirements
+[syntax]: https://github.com/EnHub-UK/Summary/wiki/Syntax-Style
+[subset]: https://github.com/EnHub-UK/Summary/wiki/Stock-Subsets
+[volumetric]: https://github.com/EnHub-UK/Summary/wiki/Creation-of-Volumetric-Archetypes
+[OAT]: https://github.com/EnHub-UK/Summary/wiki/OAT-Analysis
+[typologyreport]: https://github.com/EnHub-UK/Summary/wiki/Report-of-Typologies
+[stockanalysis]: https://github.com/EnHub-UK/Summary/wiki/Report-of-the-Housing-Stock
+[datacollection]: https://github.com/EnHub-UK/Summary/wiki/Data-Sources
+[heating]: https://github.com/EnHub-UK/Summary/wiki/Heating-Systems-Implementation
+[occupancy]: https://github.com/EnHub-UK/Summary/wiki/Occupancy-Module
+[profiler]: https://github.com/EnHub-UK/Summary/wiki/Schedules-and-Profiles
+[strategies]: https://github.com/EnHub-UK/Summary/
+[licenses]: https://github.com/EnHub-UK/Summary/wiki/Licenses
