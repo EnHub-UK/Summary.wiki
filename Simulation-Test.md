@@ -7,6 +7,8 @@ This process is contained in the file [`__MainWorkflows.R`](https://github.com/E
 
 In **`CLI`** mode, the following _call_ evaluates one single archetype, defined by its position (row) in the survey data.
 
+In Windows, `Rscript.exe` is required. Alternatively, if using `git-bash`, an alias may be created to remove the extension.
+
      Rscript --vanilla myScript/_Workflows/Run_sh_s_Single.R 1
 
 See more details on the [file](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/Run_sh_s_Single.R).
