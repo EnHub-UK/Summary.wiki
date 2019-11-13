@@ -1,4 +1,4 @@
-![](https://github.com/EnHub-UK/Platform/blob/master/public/myFigs/SAc.png)
+![](https://github.com/EnHub-UK/Summary/blob/master/myFigs/SAc.png)
 
 ---
 
