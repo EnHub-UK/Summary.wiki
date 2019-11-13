@@ -1,77 +1,35 @@
 The sources of information (aka. datasets) are structured as shown below.
+```sh
+.
+├── BEIS
+├── BREDEM
+├── CHM
+│   └── referential
+├── DECC
+├── DUKES
+├── ECUK
+│   ├── 2012
+│   └── 2014
+├── EHS -> <symlink>/UKDA-7386-stata9/
+├── Eurostat
+├── LEB
+├── ONS
+│   ├── Datasets
+│   └── NOMIS
+├── PAF
+├── TUS -> <symlink>/outData/
+├── UKHEFF
+│   └── 2011
+├── Weather
+│   ├── A-selected
+│   └── B-onebuilding
+├── Worldbank
+├── _diagrams
+├── _profiles
+└── _specialisedData
 
-    .
-    ├── CHM
-    │   ├── referential
-    │   └── tblInfo
-    ├── ECUK
-    │   ├── 2012
-    │   └── 2014
-    │       └── DescriptionB.R
-    ├── EHS
-    ├── Eurostat
-    │   └── ref-nuts-2013-60m
-    ├── IDs
-    ├── ONS
-    │   ├── NUTS_Level_3_January_2018_Full_Clipped_Boundaries_in_the_United_Kingdom
-    │   ├── OSNI
-    │   ├── UK-GeoJSON
-    │   │   ├── csv
-    │   │   └── json
-    │   │       ├── administrative
-    │   │       │   ├── eng
-    │   │       │   ├── gb
-    │   │       │   ├── ni
-    │   │       │   ├── sco
-    │   │       │   └── wal
-    │   │       ├── electoral
-    │   │       │   ├── eng
-    │   │       │   │   ├── wards_by_lad
-    │   │       │   │   └── wpc_by_lad
-    │   │       │   ├── gb
-    │   │       │   ├── ni
-    │   │       │   │   ├── deas_by_lgd
-    │   │       │   │   ├── wards_by_dea
-    │   │       │   │   └── wards_by_lgd
-    │   │       │   ├── sco
-    │   │       │   │   ├── wards_by_lad
-    │   │       │   │   └── wpc_by_lad
-    │   │       │   └── wal
-    │   │       │       ├── wards_by_lad
-    │   │       │       └── wpc_by_lad
-    │   │       ├── eurostat
-    │   │       │   ├── ew
-    │   │       │   └── sco
-    │   │       └── statistical
-    │   │           ├── eng
-    │   │           │   ├── lsoa_by_lad
-    │   │           │   ├── msoa_by_lad
-    │   │           │   ├── oa_by_lad
-    │   │           │   ├── oa_by_lsoa
-    │   │           │   └── oa_by_msoa
-    │   │           ├── sco
-    │   │           │   ├── dz_by_lad
-    │   │           │   ├── idz_by_lad
-    │   │           │   └── oa_by_lad
-    │   │           └── wal
-    │   │               ├── lsoa_by_lad
-    │   │               ├── msoa_by_lad
-    │   │               ├── oa_by_lad
-    │   │               ├── oa_by_lsoa
-    │   │               └── oa_by_msoa
-    │   ├── country_regions
-    │   └── lower_layer_super_output_area_lsoa_boundaries
-    │       └── Lower_layer_super_output_areas_(E+W)_2001_Boundaries_(Full_Clipped)_V2
-    ├── PAF
-    ├── UKHEFF
-    ├── Weather
-    ├── Worldbank
-    ├── _Diagrams
-    ├── _HouseholdEnergy
-    └── _SynPop
-
-    67 directories, 1 file
-
+27 directories
+```
 
 ### NOTES
 + The EHS folder contains a pre-mined version of the original [source](https://discover.ukdataservice.ac.uk/series/?sn=200010).
