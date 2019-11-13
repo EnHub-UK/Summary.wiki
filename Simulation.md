@@ -47,7 +47,7 @@ invisible(pblapply(stock.sample, fnRunEnergyPlusIteratively, FALSE, 'd'))
 ```
 
 # stand-alone simulation
-![](https://github.com/EnHub-UK/Platform/blob/master/public/myFigs/Tutorial/002.gif)
+![](https://github.com/EnHub-UK/Summary/blob/master/myFigs/Tutorial/002.gif)
 
 
 ---
