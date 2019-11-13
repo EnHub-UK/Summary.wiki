@@ -52,4 +52,4 @@ invisible(pblapply(stock.sample, fnRunEnergyPlusIteratively, FALSE, 'd'))
 
 ---
 
-See [Test](https://github.com/EnHub-UK/Platform/wiki/Simulation-Test)
+See [Test](https://github.com/EnHub-UK/Summary/wiki/Simulation-Test)
