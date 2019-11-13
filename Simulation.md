@@ -5,9 +5,8 @@ id.model <- 1
 
 A weather file (in Energy Plus format: `EPW`) is referenced.
 ```r
-(var.EnHub.weatherFile <- 
-      as.character(tbl.ONS.Region.ref$epw[tbl.ONS.Region.ref$Regions ==
-      as.character(tbl.EHS.buildingSet.der$.region[id.model])]))
+var.EnHub.weatherFile <-
+  fnAssignEPWfile(id.model,lst.EHS.2011.ext$dwelling.and.household.information)
 ```
 
 And the generated `IDF` is then passed to the argument of the function `fnRunEnergyPlus()` to perform the simulation 
@@ -16,21 +15,23 @@ And the generated `IDF` is then passed to the argument of the function `fnRunEne
 # simulation of one single archetype
 
 ```r
-fnRunEnergyPlus(var.idfModelToRun, id.model, var.EnHub.weatherFile, .Platform$OS.type)
+fnRunEnergyPlus(var.idfModelToRun, id.model, var.EnHub.weatherFile)
 ```
 
 If required, the output table may be directly stored in a `data.frame`.
 ```r
 tbl.Sim.outputs.der <- fnRunEnergyPlus(var.idfModelToRun, id.model,
-                                 var.EnHub.weatherFile, .Platform$OS.type)
+                                 var.EnHub.weatherFile)
 ```
 
-To check on the performance of the simulation process, a couple of parameters may be attached to the process: `proc.time()` and `progress.bar`. The following example shows their application.
+To check on the performance of the simulation process, a timer may be attached to the process: `fnChrono()`. The following example shows their application.
 ```r
-ptm <- proc.time()
-opb <- pboptions(type="txt", title="UK SET simulation")
-fnRunEnergyPlus(var.idfModelToRun, id.model, var.EnHub.weatherFile, .Platform$OS.type)
-fnDisplaySimulationUsedTime(proc.time(), ptm); rm(ptm);
+fnChrono()
+
+tbl.Sim.outputs.der <-
+fnRunEnergyPlus(var.idfModelToRun, id.model, var.EnHub.weatherFile)
+
+fnChrono()
 ```
 
 
@@ -38,10 +39,11 @@ fnDisplaySimulationUsedTime(proc.time(), ptm); rm(ptm);
 This method applies the function `fnRunEnergyPlus()` repeatedly (see the script [`Run_EnergyPlus.R`](https://github.com/EnHub-UK/Platform/blob/master/myScript/Run_EnergyPlus.R))
 
 ```r
-ptm <- proc.time()
-  opb <- pboptions(type="txt", title="UK SET simulation")
-      invisible(pblapply(1:10, fnRunEnergyPlusIteratively, F))
-fnDisplaySimulationUsedTime(proc.time(), ptm); rm(ptm);
+# verify previous simulation
+stock.sample <- fnCheckIfSimulated(stock.sample, status=T)
+
+# evaluation of chosen elements
+invisible(pblapply(stock.sample, fnRunEnergyPlusIteratively, FALSE, 'd'))
 ```
 
 # stand-alone simulation
