@@ -8,11 +8,11 @@ The algorithm employed to **generate profiles** is further described in
 
 The following example selects a device and generates its corresponding profile multiple times.
 
-![](https://github.com/EnHub-UK/Platform/blob/master/public/myFigs/ExProfileA.png)
+![](https://github.com/EnHub-UK/Summary/blob/master/myFigs/ExProfileA.png)
 
 > In brief, the comparison is made to understand how the generated values may be different, but with similar distribution.
 
-![](https://github.com/EnHub-UK/Platform/blob/master/public/myFigs/ExProfileB.png)
+![](https://github.com/EnHub-UK/Summary/blob/master/myFigs/ExProfileB.png)
 
 
 . <br>
