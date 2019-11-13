@@ -1,7 +1,7 @@
 # First Evaluation
 This process is contained in the file [`__MainWorkflows.R`](https://github.com/EnHub-UK/Platform/blob/master/myScript/__MainWorkflows.R) which must be run after a fresh installation in order to verify libraries and relative paths.
 
-![](https://github.com/EnHub-UK/Platform/blob/master/public/myFigs/Tutorial/003.gif)
+![](https://github.com/EnHub-UK/Summary/blob/master/myFigs/Tutorial/003.gif)
 
 # Simulating a single dwelling archetype
 
