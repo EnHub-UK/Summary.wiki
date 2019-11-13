@@ -75,7 +75,7 @@ R> install.packages(c('Hmisc','reshape2','plyr','dplyr','pbapply',
  - Previous versions have been employed, but require additional changes to work with the platform.
  - In particular, 8.7 introduced changes to the representation of devices fuelled by alternative sources [...](https://github.com/NREL/EnergyPlus/releases/tag/v8.7.0)
 
-:heavy_exclamation_mark: Replace the location of the **Energy Plus installation folder** defined inside the configuration file: [`config.yaml`](https://github.com/EnHub-UK/Platform/blob/master/config.yaml).
+:heavy_exclamation_mark: Replace the location of **Energy Plus** defined inside the configuration file: [`config.yaml`](https://github.com/EnHub-UK/Platform/blob/master/config.yaml).
 
 e.g.
 ```yaml
@@ -94,6 +94,7 @@ eplus:
 - This requirement becomes essential when using parallelisation; see below.
 - [:computer: *Windows*]  Although equivalent `*.bat` scripts have been created, it as assumed that `git` is installed, and so the use of [`git-bash`](https://gitforwindows.org/) is preferred. This reduces the need for additional configurations, and the workflows improve their multi-platform capability.
 
+
 ---
 
 ## Additional libraries and executables
@@ -102,9 +103,12 @@ eplus:
 
 This library is employed to compress the simulation outputs&mdash;particularly on `*.csv` tables&mdash;in more than 75%. `R` is able to directly read from compressed files, and so the processing times can be easily optimised.
 
+:heavy_exclamation_mark: Replace the location of **GZip** defined inside the configuration file: [`config.yaml`](https://github.com/EnHub-UK/Platform/blob/master/config.yaml).
+
 # `parallel`
 To enable simultaneous processes, the software [parallel](https://www.gnu.org/software/parallel/) has been tested.
 This software makes possible to request a given number of cores to distribute the processes.
+- [:computer: *Windows*] Within `git-bash`, a pseudo-portable version can be installed in the home directory. The installation will copy a series of executables into `~/usr/bin/`.
 
 .
 
