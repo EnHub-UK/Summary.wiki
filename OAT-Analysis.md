@@ -2,14 +2,14 @@
 
 ---
 
-The file [`_Run_sh_w_SA_OAT.sh`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/_Run_sh_w_SA_OAT.sh) can be used to perform sensitivity analysis of a number of chosen variables.
+The file [`_Run_w_SA_OAT.sh`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/_Run_w_SA_OAT.sh) can be used to perform sensitivity analysis of a number of chosen variables.
 
-These variables must be defined in advance, employing the file [`Run_sh_w_SA_OATvars.R`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/Run_sh_w_SA_OATvars.R) which collects data from the list [`Run_sh_w_SA_OATvars.csv`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/Run_sh_w_SA_OATvars.csv).
+These variables must be defined in advance, employing the file [`Run_sh_w_SA_OATvars.R`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/Run_sh_w_SA_OATvars.R) which collects data from the list [`Run_w_sa__OAT_vars.csv`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/Run_w_sa__OAT_vars.csv).
 
-Once the variables are defined, the script [`_Run_sh_w_SA_OAT.sh`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/_Run_sh_w_SA_OAT.sh) specifies the reference archetype to which the analysis will be applied, as well as the size of the parametrisation.
+Once the variables are defined, the script [`_Run_w_SA_OAT.sh`](https://github.com/EnHub-UK/Platform/blob/master/myScript/_Workflows/_Run_w_SA_OAT.sh) specifies the reference archetype to which the analysis will be applied, as well as the size of the parametrisation.
 
 ```sh
-./myScript/_Workflows/_Run_sh_w_SA_OAT.sh [id] [size]
+./myScript/_Workflows/_Run_w_SA_OAT.sh [ref] [size] [max] [dta]
 ```
 
 ---
