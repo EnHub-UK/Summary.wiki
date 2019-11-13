@@ -5,8 +5,13 @@ One of the parameters defined when calling the function is the property to creat
 #### &#9755; single case 
 The following example creates the IDF for the model &rarr; 1
 ```r
-var.idfModelToRun <- fnGenerateIdf(id.model <- 1, 
-                      profiles=F, status=T,CHM.tbl=T, fileonly=F) 
+var.idfModelToRun <- fnGenerateIdf(id.model <- 1,
+                                   profilesNew = TRUE,
+                                   detailedOut = TRUE,
+                                   isSimulated = FALSE,
+                                   generateIdf = TRUE,
+                                   printStatus = TRUE,
+                                   intervalOut = 'daily')
 ```
 
 #### &#9755; single case, stored in an arbitrary location. 
@@ -30,7 +35,7 @@ This mode is also used when the generation of archetypes is performed in detache
 
 
 #### &#9755; subsets
-The elements passed to the function `fnCreateMultipleIDFs()` can also be defined using the [subset](https://github.com/EnHub-UK/Platform/wiki/Stock-Subsets) method.
+The elements passed to the function `fnCreateMultipleIDFs()` can also be defined using the [subset](https://github.com/EnHub-UK/Summary/wiki/Stock-Subsets) method.
 ```r
 fnCreateMultipleIDFs(rownames(dB.EHS.subset), FALSE)
 ```
@@ -38,14 +43,14 @@ fnCreateMultipleIDFs(rownames(dB.EHS.subset), FALSE)
 #### &#9755; subsets (attachments)
 A selection of archetypes based on the attachment attributes.
 ```r
-stock.sample <- subset(tbl.CHMwEHS.expandedEquivalised.der, 
-                       .floors==1 & 
-                       .AttachState == 'Right' & 
-                       .isattic == F & 
+stock.sample <- subset(tbl.CHMwEHS.expandedEquivalised.der,
+                       .floors==1 &
+                       .AttachState == 'Right' &
+                       .isattic == F &
                        .iscellar == T)
 stock.sample <- stock.sample$HousingCode
 
-fnCreateMultipleIDFs(stock.sample)
+fnCreateMultipleIDFs(stock.sample, outResolution="m)
 ```
 
 ---
