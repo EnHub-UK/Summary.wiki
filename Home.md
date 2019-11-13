@@ -1,4 +1,4 @@
-[[https://github.com/EnHub-UK/Platform/blob/master/public/myFigs/_logo_EnHub.png]]
+[[https://github.com/EnHub-UK/Summary/blob/master/myFigs/_logo_EnHub.png]]
 
 # Welcome to the [Enhub](https://github.com/EnHub-UK/Platform) wiki!
 
